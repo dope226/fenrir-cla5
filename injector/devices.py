@@ -1020,7 +1020,7 @@ DEVICES = [
             'force_avb_tee_root_of_trust': PatchStage(
                 'force_avb_tee_root_of_trust',
                 pattern='a1 22 80 52 1f 20 03 d5 e0 21 00 10 01 40 b8 72 e2 03 13 aa e3 03 1c aa e4 03 1f aa',
-                replacement='00 00 80 52 c0 03 5f d6 1f 20 03 d5 1f 20 03 d5 1f 20 03 d5 1f 20 03 d5 1f 20 03 d5 1f 20 03 d5',
+                replacement='00 00 80 52 c0 03 5f d6 1f 20 03 d5 1f 20 03 d5 1f 20 03 d5 1f 20 03 d5 1f 20 03 d5',
                 match_mode=MatchMode.ALL,
                 description='Force TEE root of trust success',
             ),
@@ -1034,7 +1034,7 @@ DEVICES = [
             'neutralize_avb_warning_screen': PatchStage(
                 'neutralize_avb_warning_screen',
                 pattern='fd 7b be a9 f3 0b 00 f9 fd 03 00 91 f3 03 00 2a a0 73 00 91 bf 1f 00 b9',
-                replacement='00 00 80 52 c0 03 5f d6 1f 20 03 d5 1f 20 03 d5 1f 20 03 d5 1f 20 03 d5 1f 20 03 d5',
+                replacement='00 00 80 52 c0 03 5f d6 1f 20 03 d5 1f 20 03 d5 1f 20 03 d5 1f 20 03 d5',
                 match_mode=MatchMode.ALL,
                 description='Neutralize AVB warning screen',
             ),
